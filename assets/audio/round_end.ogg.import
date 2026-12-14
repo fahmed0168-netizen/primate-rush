@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/round_end.ogg-c48356b4d6b29301ef0e786c43c4d102.oggstr"
+
+[deps]
+
+source_file="res://assets/audio/round_end.ogg"
+dest_files=[ "res://.import/round_end.ogg-c48356b4d6b29301ef0e786c43c4d102.oggstr" ]
+
+[params]
+
+loop=true
+loop_offset=0

@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/amb_caves.ogg-457756304b7da392363a22b11d89b872.oggstr"
+
+[deps]
+
+source_file="res://assets/audio/amb_caves.ogg"
+dest_files=[ "res://.import/amb_caves.ogg-457756304b7da392363a22b11d89b872.oggstr" ]
+
+[params]
+
+loop=true
+loop_offset=0

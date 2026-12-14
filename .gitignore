@@ -1,0 +1,6 @@
+# Godot 3.5 import cache
+.import/
+# exported builds are shipped as release assets, not in the repo
+build/
+*.exe
+*.pck

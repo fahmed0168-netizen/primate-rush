@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/respawn.ogg-4e7c5460d5ca5147f69c992b639597b4.oggstr"
+
+[deps]
+
+source_file="res://assets/audio/respawn.ogg"
+dest_files=[ "res://.import/respawn.ogg-4e7c5460d5ca5147f69c992b639597b4.oggstr" ]
+
+[params]
+
+loop=true
+loop_offset=0
